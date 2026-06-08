@@ -124,71 +124,97 @@ def scrape_stock(symbol, stock_info):
     df = df.sort_values("date")
     return df
 
-def scrape_announcements(symbol, stock_info):
-    url = "https://edge.pse.com.ph/announcements/search.ax"
+def scrape_disclosures(symbol, stock_info):
+    disclosure_sources = [
+        {
+            "source_type": "company_announcement",
+            "url": "https://edge.pse.com.ph/announcements/search.ax",
+            "referer": "https://edge.pse.com.ph/announcements/form.do"
+        },
+        {
+            "source_type": "financial_report",
+            "url": "https://edge.pse.com.ph/financialReports/search.ax",
+            "referer": "https://edge.pse.com.ph/financialReports/form.do"
+        },
+        {
+            "source_type": "other_report",
+            "url": "https://edge.pse.com.ph/otherReports/search.ax",
+            "referer": "https://edge.pse.com.ph/otherReports/form.do"
+        }
+    ]
 
-    payload = {
-        "companyId": stock_info["cmpy_id"],
-        "keyword": "",
-        "tmplNm": "",
-        "fromDate": format_date_for_pse(CONFIG["start_date"]),
-        "toDate": format_date_for_pse(CONFIG["end_date"])
-    }
+    all_rows = []
 
-    headers = {
-        "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
-        "User-Agent": "Mozilla/5.0",
-        "Referer": "https://edge.pse.com.ph/announcements/form.do"
-    }
+    for source in disclosure_sources:
+        payload = {
+            "companyId": stock_info["cmpy_id"],
+            "keyword": "",
+            "tmplNm": "",
+            "fromDate": format_date_for_pse(CONFIG["start_date"]),
+            "toDate": format_date_for_pse(CONFIG["end_date"])
+        }
 
-    print(f"Scraping announcements for {symbol}")
+        headers = {
+            "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
+            "User-Agent": "Mozilla/5.0",
+            "Referer": source["referer"]
+        }
 
-    response = requests.post(url, data=payload, headers=headers, timeout=30)
-    response.raise_for_status()
+        print(f"Scraping {source['source_type']} for {symbol}")
 
-    soup = BeautifulSoup(response.text, "html.parser")
-    rows = []
+        response = requests.post(source["url"], data=payload, headers=headers, timeout=30)
+        response.raise_for_status()
 
-    for tr in soup.select("tbody tr"):
-        cells = tr.find_all("td")
+        soup = BeautifulSoup(response.text, "html.parser")
 
-        if len(cells) < 5:
-            continue
+        for tr in soup.select("tbody tr"):
+            cells = tr.find_all("td")
 
-        company_name = cells[0].get_text(strip=True)
-        template_name = cells[1].get_text(strip=True)
-        pse_form_number = cells[2].get_text(strip=True)
-        announce_date = cells[3].get_text(strip=True)
-        circular_number = cells[4].get_text(strip=True)
+            if len(cells) < 5:
+                continue
 
-        links = tr.find_all("a")
-        link = ""
+            company_name = cells[0].get_text(strip=True)
+            template_name = cells[1].get_text(strip=True)
+            pse_form_number = cells[2].get_text(strip=True)
+            announce_date = cells[3].get_text(strip=True)
+            reference_number = cells[4].get_text(strip=True)
 
-        if links:
-            href = links[-1].get("href", "")
-            if href.startswith("/"):
-                link = "https://edge.pse.com.ph" + href
-            else:
-                link = href
+            links = tr.find_all("a")
+            link = ""
 
-        rows.append({
-            "symbol": symbol,
-            "company_name": company_name,
-            "template_name": template_name,
-            "pse_form_number": pse_form_number,
-            "announce_datetime": pd.to_datetime(announce_date, errors="coerce"),
-            "circular_number": circular_number,
-            "link": link
-        })
+            if links:
+                href = links[-1].get("href", "")
+                if href.startswith("/"):
+                    link = "https://edge.pse.com.ph" + href
+                else:
+                    link = href
 
-    df = pd.DataFrame(rows)
+            all_rows.append({
+                "symbol": symbol,
+                "source_type": source["source_type"],
+                "company_name": company_name,
+                "template_name": template_name,
+                "pse_form_number": pse_form_number,
+                "announce_datetime": pd.to_datetime(announce_date, errors="coerce"),
+                "reference_number": reference_number,
+                "link": link
+            })
+
+    df = pd.DataFrame(all_rows)
 
     if df.empty:
         return df
 
     df = df.dropna(subset=["announce_datetime"])
     df["announce_date"] = df["announce_datetime"].dt.date
-    df = df.sort_values("announce_datetime")
+    df = df.drop_duplicates(subset=[
+        "symbol",
+        "source_type",
+        "template_name",
+        "announce_datetime",
+        "reference_number"
+    ])
+    df = df.sort_values(["symbol", "announce_datetime", "source_type"])
 
     return df
 
@@ -222,12 +248,12 @@ def analyze(df):
 
     return pd.concat(results).sort_values(["date", "symbol"])
 
-def match_gain_days_with_announcements(two_percent_days, announcements, window_before=3, window_after=1):
-    if two_percent_days.empty or announcements.empty:
+def match_gain_days_with_disclosures(two_percent_days, disclosures, window_before=3, window_after=1):
+    if two_percent_days.empty or disclosures.empty:
         return pd.DataFrame()
 
     gains = two_percent_days.copy()
-    news = announcements.copy()
+    news = disclosures.copy()
 
     gains["date"] = pd.to_datetime(gains["date"])
     news["announce_date"] = pd.to_datetime(news["announce_date"])
@@ -259,9 +285,10 @@ def match_gain_days_with_announcements(two_percent_days, announcements, window_b
                 "daily_gain": gain_row["daily_gain"],
                 "announce_date": announcement_row["announce_date"].date(),
                 "days_from_gain": days_from_gain,
+                "source_type": announcement_row["source_type"],
                 "template_name": announcement_row["template_name"],
                 "pse_form_number": announcement_row["pse_form_number"],
-                "circular_number": announcement_row["circular_number"],
+                "reference_number": announcement_row["reference_number"],
                 "link": announcement_row["link"]
             })
 
@@ -272,20 +299,21 @@ def main():
     output_dir.mkdir(exist_ok=True)
 
     all_prices = []
-    all_announcements = []
+    all_disclosures = []
     diagnostics = []
 
     for symbol in CONFIG["stocks"]:
         try:
             stock_info = lookup_stock_ids(symbol)
             df = scrape_stock(symbol, stock_info)
-            announcements = scrape_announcements(symbol, stock_info)
+            disclosures = scrape_disclosures(symbol, stock_info)
 
             diagnostics.append({
                 "symbol": symbol,
                 "cmpy_id": stock_info["cmpy_id"],
                 "security_id": stock_info["security_id"],
-                "rows_scraped": len(df)
+                "price_rows_scraped": len(df),
+                "disclosures_scraped": len(disclosures)
             })
 
             if not df.empty:
@@ -294,11 +322,11 @@ def main():
             else:
                 print(f"{symbol}: no rows found")
 
-            if not announcements.empty:
-                all_announcements.append(announcements)
-                print(f"{symbol}: saved {len(announcements)} announcements")
+            if not disclosures.empty:
+                all_disclosures.append(disclosures)
+                print(f"{symbol}: saved {len(disclosures)} disclosures")
             else:
-                print(f"{symbol}: no announcements found")
+                print(f"{symbol}: no disclosures found")
             
         except Exception as error:
             diagnostics.append({
@@ -315,20 +343,20 @@ def main():
     prices = pd.concat(all_prices).sort_values(["symbol", "date"])
     two_percent_days = analyze(prices)
 
-    if all_announcements:
-        announcements = pd.concat(all_announcements).sort_values(["symbol", "announce_datetime"])
+    if all_disclosures:
+        disclosures = pd.concat(all_disclosures).sort_values(["symbol", "announce_datetime"])
     else:
-        announcements = pd.DataFrame()
+        disclosures = pd.DataFrame()
 
-    gain_days_with_announcements = match_gain_days_with_announcements(
+    gain_days_with_disclosures = match_gain_days_with_disclosures(
         two_percent_days,
-        announcements
+        disclosures
     )
     
     prices.to_csv(output_dir / "prices.csv", index=False)
     two_percent_days.to_csv(output_dir / "two_percent_days.csv", index=False)
-    announcements.to_csv(output_dir / "announcements.csv", index=False)
-    gain_days_with_announcements.to_csv(output_dir / "gain_days_with_announcements.csv", index=False)
+    disclosures.to_csv(output_dir / "disclosures.csv", index=False)
+    gain_days_with_disclosures.to_csv(output_dir / "gain_days_with_disclosures.csv", index=False)
 
     print("")
     print("Finished.")
@@ -337,8 +365,8 @@ def main():
     print("Files created:")
     print("| output/prices.csv")
     print("| output/two_percent_days.csv")
-    print("| output/announcements.csv")
-    print("| output/gain_days_with_announcements.csv")
+    print("| output/disclosures.csv")
+    print("| output/gain_days_with_disclosures.csv")
     print("| output/diagnostics.csv")
 
     if not two_percent_days.empty:
