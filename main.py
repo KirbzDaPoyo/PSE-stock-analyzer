@@ -3,6 +3,7 @@ from datetime import date, timedelta
 import pandas as pd
 import requests
 import re
+from bs4 import BeautifulSoup
 
 CONFIG = {
     "start_date": str(date.today() - timedelta(days=90)),
@@ -58,20 +59,27 @@ def lookup_stock_ids(symbol):
     response = requests.post(url, data=payload, headers=headers, timeout=30)
     response.raise_for_status()
 
-    html = response.text
+    soup = BeautifulSoup(response.text, "html.parser")
 
-    matches = re.findall(
-        r"cmDetail\(['\"]?(\d+)['\"]?,\s*['\"]?(\d+)['\"]?\).*?class=['\"]?alignC['\"]?[^>]*>\s*" + re.escape(symbol) + r"\s*<",
-        html,
-        re.IGNORECASE | re.DOTALL
-    )
+    for tr in soup.select("tbody tr"):
+        row_text = tr.get_text(" ", strip=True)
 
-    cmpy_id, security_id = matches[0]
+        if symbol.upper() not in row_text.upper().split():
+            continue
 
-    return {
-        "cmpy_id": cmpy_id,
-        "security_id": security_id
-    }
+        onclick_elements = tr.select("[onclick]")
+
+        for element in onclick_elements:
+            onclick = element.get("onclick", "")
+            match = re.search(r"cmDetail\(['\"]?(\d+)['\"]?,\s*['\"]?(\d+)['\"]?\)", onclick)
+
+            if match:
+                return {
+                    "cmpy_id": match.group(1),
+                    "security_id": match.group(2)
+                }
+
+    raise ValueError(f"No exact cmpy_id/security_id match found for {symbol}")
 
 def scrape_stock(symbol, stock_info):
     url = "https://edge.pse.com.ph/common/DisclosureCht.ax"
@@ -116,6 +124,74 @@ def scrape_stock(symbol, stock_info):
     df = df.sort_values("date")
     return df
 
+def scrape_announcements(symbol, stock_info):
+    url = "https://edge.pse.com.ph/announcements/search.ax"
+
+    payload = {
+        "companyId": stock_info["cmpy_id"],
+        "keyword": "",
+        "tmplNm": "",
+        "fromDate": format_date_for_pse(CONFIG["start_date"]),
+        "toDate": format_date_for_pse(CONFIG["end_date"])
+    }
+
+    headers = {
+        "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
+        "User-Agent": "Mozilla/5.0",
+        "Referer": "https://edge.pse.com.ph/announcements/form.do"
+    }
+
+    print(f"Scraping announcements for {symbol}")
+
+    response = requests.post(url, data=payload, headers=headers, timeout=30)
+    response.raise_for_status()
+
+    soup = BeautifulSoup(response.text, "html.parser")
+    rows = []
+
+    for tr in soup.select("tbody tr"):
+        cells = tr.find_all("td")
+
+        if len(cells) < 5:
+            continue
+
+        company_name = cells[0].get_text(strip=True)
+        template_name = cells[1].get_text(strip=True)
+        pse_form_number = cells[2].get_text(strip=True)
+        announce_date = cells[3].get_text(strip=True)
+        circular_number = cells[4].get_text(strip=True)
+
+        links = tr.find_all("a")
+        link = ""
+
+        if links:
+            href = links[-1].get("href", "")
+            if href.startswith("/"):
+                link = "https://edge.pse.com.ph" + href
+            else:
+                link = href
+
+        rows.append({
+            "symbol": symbol,
+            "company_name": company_name,
+            "template_name": template_name,
+            "pse_form_number": pse_form_number,
+            "announce_datetime": pd.to_datetime(announce_date, errors="coerce"),
+            "circular_number": circular_number,
+            "link": link
+        })
+
+    df = pd.DataFrame(rows)
+
+    if df.empty:
+        return df
+
+    df = df.dropna(subset=["announce_datetime"])
+    df["announce_date"] = df["announce_datetime"].dt.date
+    df = df.sort_values("announce_datetime")
+
+    return df
+
 def analyze(df):
     df = df.copy()
     df["date"] = pd.to_datetime(df["date"])
@@ -146,16 +222,64 @@ def analyze(df):
 
     return pd.concat(results).sort_values(["date", "symbol"])
 
+def match_gain_days_with_announcements(two_percent_days, announcements, window_before=3, window_after=1):
+    if two_percent_days.empty or announcements.empty:
+        return pd.DataFrame()
+
+    gains = two_percent_days.copy()
+    news = announcements.copy()
+
+    gains["date"] = pd.to_datetime(gains["date"])
+    news["announce_date"] = pd.to_datetime(news["announce_date"])
+
+    rows = []
+
+    for _, gain_row in gains.iterrows():
+        symbol = gain_row["symbol"]
+        gain_date = gain_row["date"]
+
+        symbol_announcements = news[news["symbol"] == symbol].copy()
+
+        start_date = gain_date - pd.Timedelta(days=window_before)
+        end_date = gain_date + pd.Timedelta(days=window_after)
+
+        nearby = symbol_announcements[
+            (symbol_announcements["announce_date"] >= start_date)
+            & (symbol_announcements["announce_date"] <= end_date)
+        ]
+
+        for _, announcement_row in nearby.iterrows():
+            days_from_gain = (announcement_row["announce_date"] - gain_date).days
+
+            rows.append({
+                "symbol": symbol,
+                "gain_date": gain_date.date(),
+                "previous_close": gain_row["previous_close"],
+                "close": gain_row["close"],
+                "daily_gain": gain_row["daily_gain"],
+                "announce_date": announcement_row["announce_date"].date(),
+                "days_from_gain": days_from_gain,
+                "template_name": announcement_row["template_name"],
+                "pse_form_number": announcement_row["pse_form_number"],
+                "circular_number": announcement_row["circular_number"],
+                "link": announcement_row["link"]
+            })
+
+    return pd.DataFrame(rows)
+
 def main():
-    Path("output").mkdir(exist_ok=True)
+    output_dir = Path("output")
+    output_dir.mkdir(exist_ok=True)
 
     all_prices = []
+    all_announcements = []
     diagnostics = []
 
     for symbol in CONFIG["stocks"]:
         try:
             stock_info = lookup_stock_ids(symbol)
             df = scrape_stock(symbol, stock_info)
+            announcements = scrape_announcements(symbol, stock_info)
 
             diagnostics.append({
                 "symbol": symbol,
@@ -169,21 +293,42 @@ def main():
                 print(f"{symbol}: saved {len(df)} rows")
             else:
                 print(f"{symbol}: no rows found")
-                
+
+            if not announcements.empty:
+                all_announcements.append(announcements)
+                print(f"{symbol}: saved {len(announcements)} announcements")
+            else:
+                print(f"{symbol}: no announcements found")
+            
         except Exception as error:
             diagnostics.append({
                 "symbol": symbol,
-                "cmpy_id": stock_info["cmpy_id"],
-                "security_id": stock_info["security_id"],
                 "error": str(error)
             })
             print(f"{symbol}: error: {error}")
 
-    pd.DataFrame(diagnostics).to_csv("output/diagnostics.csv", index=False)
+    pd.DataFrame(diagnostics).to_csv(output_dir / "diagnostics.csv", index=False)
+    if not all_prices:
+        print("No price rows were scraped. Check output/diagnostics.csv.")
+        return
+
     prices = pd.concat(all_prices).sort_values(["symbol", "date"])
     two_percent_days = analyze(prices)
-    prices.to_csv("output/prices.csv", index=False)
-    two_percent_days.to_csv("output/two_percent_days.csv", index=False)
+
+    if all_announcements:
+        announcements = pd.concat(all_announcements).sort_values(["symbol", "announce_datetime"])
+    else:
+        announcements = pd.DataFrame()
+
+    gain_days_with_announcements = match_gain_days_with_announcements(
+        two_percent_days,
+        announcements
+    )
+    
+    prices.to_csv(output_dir / "prices.csv", index=False)
+    two_percent_days.to_csv(output_dir / "two_percent_days.csv", index=False)
+    announcements.to_csv(output_dir / "announcements.csv", index=False)
+    gain_days_with_announcements.to_csv(output_dir / "gain_days_with_announcements.csv", index=False)
 
     print("")
     print("Finished.")
@@ -192,6 +337,8 @@ def main():
     print("Files created:")
     print("| output/prices.csv")
     print("| output/two_percent_days.csv")
+    print("| output/announcements.csv")
+    print("| output/gain_days_with_announcements.csv")
     print("| output/diagnostics.csv")
 
     if not two_percent_days.empty:

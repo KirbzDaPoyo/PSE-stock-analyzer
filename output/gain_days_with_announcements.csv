@@ -1,0 +1,221 @@
+symbol,gain_date,previous_close,close,daily_gain,announce_date,days_from_gain,template_name,pse_form_number,circular_number,link
+AP,2026-03-11,42.0,44.0,0.047619047619047616,2026-03-12,1,Clarification of News Reports,4-13,C01604-2026,#viewer
+ICT,2026-03-11,710.0,730.0,0.028169014084507043,2026-03-10,-1,Share Buy-Back Transactions,9-1,C01533-2026,#viewer
+JFC,2026-03-11,195.2,200.0,0.024590163934426288,2026-03-10,-1,Press Release,4-31,C01562-2026,#viewer
+JFC,2026-03-11,195.2,200.0,0.024590163934426288,2026-03-10,-1,Material Information/Transactions,4-30,C01563-2026,#viewer
+PCOR,2026-03-11,3.24,3.32,0.024691358024691242,2026-03-11,0,Notice of Analysts'/Investors' Briefing,14-1,C01587-2026,#viewer
+PCOR,2026-03-13,3.37,3.5,0.038575667655786315,2026-03-11,-2,Notice of Analysts'/Investors' Briefing,14-1,C01587-2026,#viewer
+JFC,2026-03-17,181.6,186.2,0.025330396475770893,2026-03-16,-1,Change in Number of Issued and/or Outstanding Shares,4-11,C01714-2026,#viewer
+JGS,2026-03-17,25.1,26.0,0.03585657370517922,2026-03-17,0,Notice of Analysts'/Investors' Briefing,14-1,C01795-2026,#viewer
+MYNLD,2026-03-17,19.38,19.96,0.029927760577915474,2026-03-16,-1,Amendments to By-Laws,4-4,C01713-2026,#viewer
+MYNLD,2026-03-17,19.38,19.96,0.029927760577915474,2026-03-16,-1,Material Information/Transactions,4-30,C01715-2026,#viewer
+JGS,2026-03-18,26.0,26.85,0.03269230769230775,2026-03-17,-1,Notice of Analysts'/Investors' Briefing,14-1,C01795-2026,#viewer
+ACEN,2026-03-24,2.53,2.67,0.055335968379446696,2026-03-25,1,Press Release,4-31,C01999-2026,#viewer
+AGI,2026-03-24,8.03,8.25,0.027397260273972684,2026-03-23,-1,Share Buy-Back Transactions,9-1,C01918-2026,#viewer
+AGI,2026-03-24,8.03,8.25,0.027397260273972684,2026-03-24,0,Share Buy-Back Transactions,9-1,C01950-2026,#viewer
+AGI,2026-03-24,8.03,8.25,0.027397260273972684,2026-03-25,1,Share Buy-Back Transactions,9-1,C01982-2026,#viewer
+ALI,2026-03-24,16.92,17.46,0.031914893617021226,2026-03-24,0,Material Information/Transactions,4-30,C01945-2026,#viewer
+JFC,2026-03-24,177.3,182.5,0.02932882120699373,2026-03-24,0,Change in Shareholdings of Directors and Principal Officers,13-1,C01964-2026,#viewer
+URC,2026-03-24,62.75,65.0,0.035856573705179286,2026-03-23,-1,Share Buy-Back Transactions,9-1,C01910-2026,#viewer
+URC,2026-03-24,62.75,65.0,0.035856573705179286,2026-03-24,0,Share Buy-Back Transactions,9-1,C01951-2026,#viewer
+ACEN,2026-03-25,2.67,2.77,0.03745318352059929,2026-03-25,0,Press Release,4-31,C01999-2026,#viewer
+AGI,2026-03-25,8.25,8.43,0.021818181818181785,2026-03-23,-2,Share Buy-Back Transactions,9-1,C01918-2026,#viewer
+AGI,2026-03-25,8.25,8.43,0.021818181818181785,2026-03-24,-1,Share Buy-Back Transactions,9-1,C01950-2026,#viewer
+AGI,2026-03-25,8.25,8.43,0.021818181818181785,2026-03-25,0,Share Buy-Back Transactions,9-1,C01982-2026,#viewer
+AGI,2026-03-25,8.25,8.43,0.021818181818181785,2026-03-26,1,Share Buy-Back Transactions,9-1,C02036-2026,#viewer
+ALI,2026-03-25,17.46,17.98,0.02978235967926687,2026-03-24,-1,Material Information/Transactions,4-30,C01945-2026,#viewer
+BDO,2026-03-25,117.1,122.0,0.04184457728437238,2026-03-23,-2,Change in Number of Issued and/or Outstanding Shares,4-11,C01943-2026,#viewer
+BDO,2026-03-25,117.1,122.0,0.04184457728437238,2026-03-24,-1,Change in Shareholdings of Directors and Principal Officers,13-1,C01970-2026,#viewer
+ICT,2026-03-25,686.0,704.5,0.02696793002915452,2026-03-23,-2,Acquisition or Disposition of Shares of Another Corporation,4-2,C01933-2026,#viewer
+MYNLD,2026-03-25,19.68,20.25,0.028963414634146357,2026-03-26,1,Material Information/Transactions,4-30,C02058-2026,#viewer
+AGI,2026-03-26,8.43,8.82,0.046263345195729604,2026-03-23,-3,Share Buy-Back Transactions,9-1,C01918-2026,#viewer
+AGI,2026-03-26,8.43,8.82,0.046263345195729604,2026-03-24,-2,Share Buy-Back Transactions,9-1,C01950-2026,#viewer
+AGI,2026-03-26,8.43,8.82,0.046263345195729604,2026-03-25,-1,Share Buy-Back Transactions,9-1,C01982-2026,#viewer
+AGI,2026-03-26,8.43,8.82,0.046263345195729604,2026-03-26,0,Share Buy-Back Transactions,9-1,C02036-2026,#viewer
+AGI,2026-03-26,8.43,8.82,0.046263345195729604,2026-03-27,1,Share Buy-Back Transactions,9-1,C02139-2026,#viewer
+ACEN,2026-03-27,2.76,2.85,0.03260869565217402,2026-03-25,-2,Press Release,4-31,C01999-2026,#viewer
+AGI,2026-03-27,8.82,9.25,0.04875283446712015,2026-03-24,-3,Share Buy-Back Transactions,9-1,C01950-2026,#viewer
+AGI,2026-03-27,8.82,9.25,0.04875283446712015,2026-03-25,-2,Share Buy-Back Transactions,9-1,C01982-2026,#viewer
+AGI,2026-03-27,8.82,9.25,0.04875283446712015,2026-03-26,-1,Share Buy-Back Transactions,9-1,C02036-2026,#viewer
+AGI,2026-03-27,8.82,9.25,0.04875283446712015,2026-03-27,0,Share Buy-Back Transactions,9-1,C02139-2026,#viewer
+AP,2026-03-27,43.5,44.6,0.025287356321839115,2026-03-24,-3,Material Information/Transactions,4-30,C01974-2026,#viewer
+AP,2026-03-27,43.5,44.6,0.025287356321839115,2026-03-25,-2,Material Information/Transactions,4-30,C01986-2026,#viewer
+JGS,2026-03-27,26.2,27.3,0.04198473282442754,2026-03-25,-2,Material Information/Transactions,4-30,C01980-2026,#viewer
+JGS,2026-03-27,26.2,27.3,0.04198473282442754,2026-03-25,-2,Press Release,4-31,C01989-2026,#viewer
+JGS,2026-03-27,26.2,27.3,0.04198473282442754,2026-03-25,-2,Notice of Annual or Special Stockholders' Meeting,7-1,C01996-2026,#viewer
+SGP,2026-03-27,20.95,21.45,0.02386634844868735,2026-03-27,0,Material Information/Transactions,4-30,C02142-2026,#viewer
+SGP,2026-03-27,20.95,21.45,0.02386634844868735,2026-03-27,0,Declaration of Cash Dividends,6-1,C02141-2026,#viewer
+SGP,2026-03-30,21.45,22.05,0.027972027972028038,2026-03-27,-3,Material Information/Transactions,4-30,C02142-2026,#viewer
+SGP,2026-03-30,21.45,22.05,0.027972027972028038,2026-03-27,-3,Declaration of Cash Dividends,6-1,C02141-2026,#viewer
+SPNEC,2026-03-30,1.28,1.31,0.02343750000000002,2026-03-27,-3,[Amend-1]Amendments to Articles of Incorporation,4-3,C02129-2026,#viewer
+SPNEC,2026-03-30,1.28,1.31,0.02343750000000002,2026-03-27,-3,[Amend-1]Amendments to By-Laws,4-4,C02130-2026,#viewer
+SPNEC,2026-03-30,1.28,1.31,0.02343750000000002,2026-03-27,-3,[Amend-1]Change in Corporate Name and/or Stock Symbol,4-7,C02131-2026,#viewer
+SPNEC,2026-03-30,1.28,1.31,0.02343750000000002,2026-03-27,-3,[Amend-1]Amendments to Articles of Incorporation,4-3,C02132-2026,#viewer
+SPNEC,2026-03-30,1.28,1.31,0.02343750000000002,2026-03-27,-3,Notice of Annual or Special Stockholders' Meeting,7-1,C02133-2026,#viewer
+SPNEC,2026-03-30,1.28,1.31,0.02343750000000002,2026-03-27,-3,Creation and Issuance of New Equity Security,4-15,C02134-2026,#viewer
+SPNEC,2026-03-30,1.28,1.31,0.02343750000000002,2026-03-27,-3,Change in Par Value,4-12,C02135-2026,#viewer
+SPNEC,2026-03-30,1.28,1.31,0.02343750000000002,2026-03-27,-3,Reclassification of Shares,4-20,C02136-2026,#viewer
+SPNEC,2026-03-30,1.28,1.31,0.02343750000000002,2026-03-27,-3,Postponement of Annual Stockholders' Meeting,7-2,C02143-2026,#viewer
+AGI,2026-04-01,8.98,9.29,0.034521158129175805,2026-03-30,-2,Share Buy-Back Transactions,9-1,C02162-2026,#viewer
+AGI,2026-04-01,8.98,9.29,0.034521158129175805,2026-03-31,-1,Share Buy-Back Transactions,9-1,C02211-2026,#viewer
+AGI,2026-04-01,8.98,9.29,0.034521158129175805,2026-04-01,0,Share Buy-Back Transactions,9-1,C02235-2026,#viewer
+BDO,2026-04-01,112.8,119.0,0.05496453900709222,2026-04-01,0,Change in Shareholdings of Directors and Principal Officers,13-1,C02251-2026,#viewer
+BDO,2026-04-01,112.8,119.0,0.05496453900709222,2026-04-01,0,Change in Shareholdings of Directors and Principal Officers,13-1,C02252-2026,#viewer
+MYNLD,2026-04-01,20.1,20.6,0.02487562189054726,2026-04-01,0,[Amend-2]Notice of Annual or Special Stockholders' Meeting,7-1,C02226-2026,#viewer
+MYNLD,2026-04-01,20.1,20.6,0.02487562189054726,2026-04-01,0,Amendments to By-Laws,4-4,C02227-2026,#viewer
+AGI,2026-04-06,9.29,9.5,0.022604951560818178,2026-04-06,0,Share Buy-Back Transactions,9-1,C02257-2026,#viewer
+AGI,2026-04-06,9.29,9.5,0.022604951560818178,2026-04-06,0,[Amend-1]Share Buy-Back Transactions,9-1,C02271-2026,#viewer
+AGI,2026-04-06,9.29,9.5,0.022604951560818178,2026-04-07,1,Share Buy-Back Transactions,9-1,C02285-2026,#viewer
+AGI,2026-04-07,9.5,9.98,0.05052631578947373,2026-04-06,-1,Share Buy-Back Transactions,9-1,C02257-2026,#viewer
+AGI,2026-04-07,9.5,9.98,0.05052631578947373,2026-04-06,-1,[Amend-1]Share Buy-Back Transactions,9-1,C02271-2026,#viewer
+AGI,2026-04-07,9.5,9.98,0.05052631578947373,2026-04-07,0,Share Buy-Back Transactions,9-1,C02285-2026,#viewer
+AGI,2026-04-07,9.5,9.98,0.05052631578947373,2026-04-08,1,Share Buy-Back Transactions,9-1,C02338-2026,#viewer
+ALI,2026-04-08,16.9,18.4,0.08875739644970415,2026-04-06,-2,Share Buy-Back Transactions,9-1,C02261-2026,#viewer
+ALI,2026-04-08,16.9,18.4,0.08875739644970415,2026-04-06,-2,Material Information/Transactions,4-30,C02263-2026,#viewer
+ALI,2026-04-08,16.9,18.4,0.08875739644970415,2026-04-07,-1,Share Buy-Back Transactions,9-1,C02287-2026,#viewer
+ALI,2026-04-08,16.9,18.4,0.08875739644970415,2026-04-08,0,Share Buy-Back Transactions,9-1,C02334-2026,#viewer
+BDO,2026-04-08,117.9,123.1,0.044105173876166144,2026-04-07,-1,Change in Shareholdings of Directors and Principal Officers,13-1,C02327-2026,#viewer
+ACEN,2026-04-13,2.97,3.03,0.02020202020202007,2026-04-13,0,Notice of Analysts'/Investors' Briefing,14-1,C02447-2026,#viewer
+BPI,2026-04-15,99.2,102.3,0.03124999999999994,2026-04-13,-2,Notice of Analysts'/Investors' Briefing,14-1,C02427-2026,#viewer
+BPI,2026-04-15,99.2,102.3,0.03124999999999994,2026-04-16,1,Material Information/Transactions,4-30,C02575-2026,#viewer
+ICT,2026-04-15,720.0,735.0,0.020833333333333332,2026-04-15,0,Share Buy-Back Transactions,9-1,C02515-2026,#viewer
+ICT,2026-04-15,720.0,735.0,0.020833333333333332,2026-04-15,0,Share Buy-Back Transactions,9-1,C02516-2026,#viewer
+ICT,2026-04-15,720.0,735.0,0.020833333333333332,2026-04-15,0,[Amend-1]Acquisition or Disposition of Shares of Another Corporation,4-2,C02520-2026,#viewer
+ICT,2026-04-15,720.0,735.0,0.020833333333333332,2026-04-16,1,Results of Annual or Special Stockholders' Meeting,4-24,C02624-2026,#viewer
+ICT,2026-04-15,720.0,735.0,0.020833333333333332,2026-04-16,1,Results of Organizational Meeting of Board of Directors,4-25,C02625-2026,#viewer
+ICT,2026-04-15,720.0,735.0,0.020833333333333332,2026-04-16,1,[Amend-1]Creation and Issuance of New Equity Security,4-15,C02628-2026,#viewer
+ICT,2026-04-15,720.0,735.0,0.020833333333333332,2026-04-16,1,[Amend-1]Material Information/Transactions,4-30,C02630-2026,#viewer
+ICT,2026-04-15,720.0,735.0,0.020833333333333332,2026-04-16,1,[Amend-1]Declassification of Shares,4-19,C02629-2026,#viewer
+ICT,2026-04-15,720.0,735.0,0.020833333333333332,2026-04-16,1,[Amend-1]Amendments to Articles of Incorporation,4-3,C02631-2026,#viewer
+ICT,2026-04-15,720.0,735.0,0.020833333333333332,2026-04-16,1,[Amend-1]Amendments to By-Laws,4-4,C02632-2026,#viewer
+JFC,2026-04-16,160.0,164.5,0.028125,2026-04-13,-3,Change in Number of Issued and/or Outstanding Shares,4-11,C02426-2026,#viewer
+JFC,2026-04-16,160.0,164.5,0.028125,2026-04-13,-3,Change in Shareholdings of Directors and Principal Officers,13-1,C02430-2026,#viewer
+JFC,2026-04-16,160.0,164.5,0.028125,2026-04-14,-2,Press Release,4-31,C02482-2026,#viewer
+JFC,2026-04-16,160.0,164.5,0.028125,2026-04-14,-2,Change in Shareholdings of Directors and Principal Officers,13-1,C02493-2026,#viewer
+JFC,2026-04-16,160.0,164.5,0.028125,2026-04-16,0,Acquisition or Disposition of Shares by Subsidiaries/Affiliates,10-1,C02582-2026,#viewer
+JFC,2026-04-16,160.0,164.5,0.028125,2026-04-16,0,Press Release,4-31,C02597-2026,#viewer
+JFC,2026-04-16,160.0,164.5,0.028125,2026-04-16,0,Press Release,4-31,C02612-2026,#viewer
+JFC,2026-04-16,160.0,164.5,0.028125,2026-04-16,0,Declaration of Cash Dividends,6-1,C02611-2026,#viewer
+JFC,2026-04-16,160.0,164.5,0.028125,2026-04-16,0,[Amend-1]Acquisition or Disposition of Shares of Another Corporation,4-2,C02634-2026,#viewer
+JFC,2026-04-16,160.0,164.5,0.028125,2026-04-16,0,Press Release,4-31,C02635-2026,#viewer
+JGS,2026-04-17,26.35,26.9,0.020872865275142205,2026-04-15,-2,[Amend-1]Notice of Annual or Special Stockholders' Meeting,7-1,C02530-2026,#viewer
+JGS,2026-04-21,26.9,28.5,0.05947955390334578,2026-04-21,0,Material Information/Transactions,4-30,C02705-2026,#viewer
+JFC,2026-04-23,160.0,163.4,0.021250000000000036,2026-04-22,-1,Change in Number of Issued and/or Outstanding Shares,4-11,C02773-2026,#viewer
+MYNLD,2026-04-28,21.0,21.8,0.038095238095238126,2026-04-28,0,Results of Annual or Special Stockholders' Meeting,4-24,C02943-2026,#viewer
+MYNLD,2026-04-28,21.0,21.8,0.038095238095238126,2026-04-28,0,[Amend-1]Amendments to Articles of Incorporation,4-3,C02944-2026,#viewer
+MYNLD,2026-04-28,21.0,21.8,0.038095238095238126,2026-04-28,0,[Amend-1]Amendments to By-Laws,4-4,C02946-2026,#viewer
+MYNLD,2026-04-28,21.0,21.8,0.038095238095238126,2026-04-28,0,[Amend-1]Amendments to By-Laws,4-4,C02947-2026,#viewer
+MYNLD,2026-04-28,21.0,21.8,0.038095238095238126,2026-04-29,1,Results of Organizational Meeting of Board of Directors,4-25,C02991-2026,#viewer
+MYNLD,2026-04-28,21.0,21.8,0.038095238095238126,2026-04-29,1,Press Release,4-31,C02993-2026,#viewer
+ACEN,2026-04-29,2.66,2.77,0.041353383458646566,2026-04-29,0,Press Release,4-31,C02990-2026,#viewer
+ACEN,2026-04-29,2.66,2.77,0.041353383458646566,2026-04-29,0,Press Release,4-31,C02992-2026,#viewer
+AP,2026-04-29,43.95,45.3,0.030716723549487922,2026-04-28,-1,Material Information/Transactions,4-30,C02919-2026,#viewer
+AP,2026-04-29,43.95,45.3,0.030716723549487922,2026-04-28,-1,Material Information/Transactions,4-30,C02920-2026,#viewer
+AP,2026-04-29,43.95,45.3,0.030716723549487922,2026-04-28,-1,Results of Annual or Special Stockholders' Meeting,4-24,C02921-2026,#viewer
+AP,2026-04-29,43.95,45.3,0.030716723549487922,2026-04-28,-1,Results of Organizational Meeting of Board of Directors,4-25,C02932-2026,#viewer
+BDO,2026-04-29,112.7,115.8,0.02750665483584733,2026-04-27,-2,Press Release,4-31,C02864-2026,#viewer
+BDO,2026-04-29,112.7,115.8,0.02750665483584733,2026-04-27,-2,Results of Annual or Special Stockholders' Meeting,4-24,C02871-2026,#viewer
+BDO,2026-04-29,112.7,115.8,0.02750665483584733,2026-04-27,-2,Results of Organizational Meeting of Board of Directors,4-25,C02872-2026,#viewer
+BDO,2026-04-29,112.7,115.8,0.02750665483584733,2026-04-28,-1,Material Information/Transactions,4-30,C02979-2026,#viewer
+SPNEC,2026-04-29,1.54,1.61,0.04545454545454549,2026-04-30,1,Change in Shareholdings of Directors and Principal Officers,13-1,C03061-2026,#viewer
+ACEN,2026-04-30,2.77,2.84,0.025270758122743625,2026-04-29,-1,Press Release,4-31,C02990-2026,#viewer
+ACEN,2026-04-30,2.77,2.84,0.025270758122743625,2026-04-29,-1,Press Release,4-31,C02992-2026,#viewer
+ICT,2026-05-04,710.0,753.0,0.06056338028169014,2026-05-04,0,Press Release,4-31,C03130-2026,#viewer
+ICT,2026-05-04,710.0,753.0,0.06056338028169014,2026-05-04,0,Material Information/Transactions,4-30,C03131-2026,#viewer
+SPNEC,2026-05-04,1.6,1.66,0.037499999999999895,2026-05-05,1,"Change in Directors and/or Officers (Resignation, Removal or Appointment, Election and/or Promotion)",4-8,C03153-2026,#viewer
+ACEN,2026-05-05,2.78,3.0,0.07913669064748209,2026-05-04,-1,Material Information/Transactions,4-30,C03084-2026,#viewer
+ACEN,2026-05-05,2.78,3.0,0.07913669064748209,2026-05-04,-1,Declaration of Cash Dividends,6-1,C03139-2026,#viewer
+ACEN,2026-05-05,2.78,3.0,0.07913669064748209,2026-05-04,-1,Declaration of Cash Dividends,6-1,C03140-2026,#viewer
+ACEN,2026-05-05,2.78,3.0,0.07913669064748209,2026-05-05,0,Material Information/Transactions,4-30,C03152-2026,#viewer
+SGP,2026-05-05,24.0,25.25,0.052083333333333336,2026-05-06,1,Material Information/Transactions,4-30,C03250-2026,#viewer
+SPNEC,2026-05-05,1.66,1.72,0.036144578313253045,2026-05-05,0,"Change in Directors and/or Officers (Resignation, Removal or Appointment, Election and/or Promotion)",4-8,C03153-2026,#viewer
+ACEN,2026-05-06,3.0,3.21,0.06999999999999999,2026-05-04,-2,Material Information/Transactions,4-30,C03084-2026,#viewer
+ACEN,2026-05-06,3.0,3.21,0.06999999999999999,2026-05-04,-2,Declaration of Cash Dividends,6-1,C03139-2026,#viewer
+ACEN,2026-05-06,3.0,3.21,0.06999999999999999,2026-05-04,-2,Declaration of Cash Dividends,6-1,C03140-2026,#viewer
+ACEN,2026-05-06,3.0,3.21,0.06999999999999999,2026-05-05,-1,Material Information/Transactions,4-30,C03152-2026,#viewer
+ICT,2026-05-06,747.0,785.0,0.050870147255689425,2026-05-04,-2,Press Release,4-31,C03130-2026,#viewer
+ICT,2026-05-06,747.0,785.0,0.050870147255689425,2026-05-04,-2,Material Information/Transactions,4-30,C03131-2026,#viewer
+JGS,2026-05-06,27.0,28.0,0.037037037037037035,2026-05-07,1,Notice of Analysts'/Investors' Briefing,14-1,C03264-2026,#viewer
+SGP,2026-05-06,25.25,26.5,0.04950495049504951,2026-05-06,0,Material Information/Transactions,4-30,C03250-2026,#viewer
+ALI,2026-05-07,15.32,15.8,0.031331592689295064,2026-05-04,-3,Clarification of News Reports,4-13,C03113-2026,#viewer
+BDO,2026-05-07,111.8,117.1,0.0474060822898032,2026-05-05,-2,Change in Number of Issued and/or Outstanding Shares,4-11,C03156-2026,#viewer
+BDO,2026-05-07,111.8,117.1,0.0474060822898032,2026-05-06,-1,Change in Shareholdings of Directors and Principal Officers,13-1,C03216-2026,#viewer
+BDO,2026-05-07,111.8,117.1,0.0474060822898032,2026-05-06,-1,Change in Shareholdings of Directors and Principal Officers,13-1,C03217-2026,#viewer
+BDO,2026-05-07,111.8,117.1,0.0474060822898032,2026-05-07,0,Change in Shareholdings of Directors and Principal Officers,13-1,C03287-2026,#viewer
+GLO,2026-05-07,1621.0,1660.0,0.024059222702035782,2026-05-04,-3,Notice of Analysts'/Investors' Briefing,14-1,C03122-2026,#viewer
+ACEN,2026-05-11,3.29,3.39,0.030395136778115527,2026-05-08,-3,Press Release,4-31,C03343-2026,#viewer
+ACEN,2026-05-11,3.29,3.39,0.030395136778115527,2026-05-11,0,Press Release,4-31,C03366-2026,#viewer
+ACEN,2026-05-11,3.29,3.39,0.030395136778115527,2026-05-12,1,Material Information/Transactions,4-30,C03380-2026,#viewer
+ACEN,2026-05-11,3.29,3.39,0.030395136778115527,2026-05-12,1,Press Release,4-31,C03403-2026,#viewer
+SMPH,2026-05-11,19.1,19.54,0.023036649214659564,2026-05-08,-3,Share Buy-Back Transactions,9-1,C03303-2026,#viewer
+SMPH,2026-05-11,19.1,19.54,0.023036649214659564,2026-05-11,0,Share Buy-Back Transactions,9-1,C03357-2026,#viewer
+JGS,2026-05-12,25.65,26.4,0.029239766081871347,2026-05-13,1,Declaration of Cash Dividends,6-1,C03427-2026,#viewer
+JGS,2026-05-12,25.65,26.4,0.029239766081871347,2026-05-13,1,Material Information/Transactions,4-30,C03428-2026,#viewer
+JGS,2026-05-12,25.65,26.4,0.029239766081871347,2026-05-13,1,Press Release,4-31,C03429-2026,#viewer
+BDO,2026-05-13,118.5,122.0,0.029535864978902954,2026-05-11,-2,Change in Shareholdings of Directors and Principal Officers,13-1,C03359-2026,#viewer
+GLO,2026-05-14,1730.0,1765.0,0.02023121387283237,2026-05-12,-2,Press Release,4-31,C03379-2026,#viewer
+GLO,2026-05-14,1730.0,1765.0,0.02023121387283237,2026-05-12,-2,Declaration of Cash Dividends,6-1,C03384-2026,#viewer
+GLO,2026-05-14,1730.0,1765.0,0.02023121387283237,2026-05-13,-1,Material Information/Transactions,4-30,C03474-2026,#viewer
+JFC,2026-05-14,135.0,140.0,0.037037037037037035,2026-05-12,-2,Press Release,4-31,C03390-2026,#viewer
+JFC,2026-05-14,135.0,140.0,0.037037037037037035,2026-05-12,-2,[Amend-1]Notice of Annual or Special Stockholders' Meeting,7-1,C03393-2026,#viewer
+JFC,2026-05-14,135.0,140.0,0.037037037037037035,2026-05-12,-2,Change in Shareholdings of Directors and Principal Officers,13-1,C03396-2026,#viewer
+JGS,2026-05-14,25.5,26.4,0.03529411764705877,2026-05-13,-1,Declaration of Cash Dividends,6-1,C03427-2026,#viewer
+JGS,2026-05-14,25.5,26.4,0.03529411764705877,2026-05-13,-1,Material Information/Transactions,4-30,C03428-2026,#viewer
+JGS,2026-05-14,25.5,26.4,0.03529411764705877,2026-05-13,-1,Press Release,4-31,C03429-2026,#viewer
+JGS,2026-05-14,25.5,26.4,0.03529411764705877,2026-05-15,1,Clarification of News Reports,4-13,C03596-2026,#viewer
+JGS,2026-05-14,25.5,26.4,0.03529411764705877,2026-05-15,1,Results of Annual or Special Stockholders' Meeting,4-24,C03620-2026,#viewer
+GLO,2026-05-15,1765.0,1805.0,0.0226628895184136,2026-05-12,-3,Press Release,4-31,C03379-2026,#viewer
+GLO,2026-05-15,1765.0,1805.0,0.0226628895184136,2026-05-12,-3,Declaration of Cash Dividends,6-1,C03384-2026,#viewer
+GLO,2026-05-15,1765.0,1805.0,0.0226628895184136,2026-05-13,-2,Material Information/Transactions,4-30,C03474-2026,#viewer
+ACEN,2026-05-19,3.15,3.25,0.03174603174603177,2026-05-18,-1,Press Release,4-31,C03653-2026,#viewer
+ACEN,2026-05-19,3.15,3.25,0.03174603174603177,2026-05-20,1,Press Release,4-31,C03726-2026,#viewer
+BPI,2026-05-21,87.1,89.5,0.027554535017221653,2026-05-21,0,Material Information/Transactions,4-30,C03738-2026,#viewer
+BPI,2026-05-21,87.1,89.5,0.027554535017221653,2026-05-21,0,Declaration of Cash Dividends,6-1,C03742-2026,#viewer
+ACEN,2026-05-22,3.01,3.1,0.029900332225913723,2026-05-20,-2,Press Release,4-31,C03726-2026,#viewer
+ACEN,2026-05-22,3.01,3.1,0.029900332225913723,2026-05-22,0,[Amend-1]Declaration of Cash Dividends,6-1,C03811-2026,#viewer
+ACEN,2026-05-22,3.01,3.1,0.029900332225913723,2026-05-22,0,Press Release,4-31,C03813-2026,#viewer
+ALI,2026-05-25,15.5,15.92,0.027096774193548383,2026-05-26,1,Material Information/Transactions,4-30,C03875-2026,#viewer
+BPI,2026-05-25,88.35,91.1,0.031126202603282402,2026-05-25,0,Change in Number of Issued and/or Outstanding Shares,4-11,C03845-2026,#viewer
+URC,2026-05-29,60.6,61.9,0.021452145214521406,2026-05-28,-1,Share Buy-Back Transactions,9-1,C03915-2026,#viewer
+ICT,2026-06-01,752.5,780.0,0.036544850498338874,2026-06-01,0,Share Buy-Back Transactions,9-1,C04047-2026,#viewer
+ICT,2026-06-01,752.5,780.0,0.036544850498338874,2026-06-02,1,Share Buy-Back Transactions,9-1,C04085-2026,#viewer
+JFC,2026-06-01,126.9,130.6,0.029156816390858854,2026-05-29,-3,Acquisition or Disposition of Shares by Subsidiaries/Affiliates,10-1,C03956-2026,#viewer
+JFC,2026-06-01,126.9,130.6,0.029156816390858854,2026-06-01,0,Acquisition or Disposition of Shares by Subsidiaries/Affiliates,10-1,C04017-2026,#viewer
+JFC,2026-06-01,126.9,130.6,0.029156816390858854,2026-06-01,0,Change in Shareholdings of Directors and Principal Officers,13-1,C04039-2026,#viewer
+JFC,2026-06-01,126.9,130.6,0.029156816390858854,2026-06-02,1,Acquisition or Disposition of Shares by Subsidiaries/Affiliates,10-1,C04057-2026,#viewer
+ICT,2026-06-02,780.0,830.0,0.0641025641025641,2026-06-01,-1,Share Buy-Back Transactions,9-1,C04047-2026,#viewer
+ICT,2026-06-02,780.0,830.0,0.0641025641025641,2026-06-02,0,Share Buy-Back Transactions,9-1,C04085-2026,#viewer
+ICT,2026-06-02,780.0,830.0,0.0641025641025641,2026-06-03,1,Material Information/Transactions,4-30,C04105-2026,#viewer
+ICT,2026-06-02,780.0,830.0,0.0641025641025641,2026-06-03,1,"Change in Directors and/or Officers (Resignation, Removal or Appointment, Election and/or Promotion)",4-8,C04106-2026,#viewer
+JFC,2026-06-02,130.6,134.9,0.032924961715160884,2026-06-01,-1,Acquisition or Disposition of Shares by Subsidiaries/Affiliates,10-1,C04017-2026,#viewer
+JFC,2026-06-02,130.6,134.9,0.032924961715160884,2026-06-01,-1,Change in Shareholdings of Directors and Principal Officers,13-1,C04039-2026,#viewer
+JFC,2026-06-02,130.6,134.9,0.032924961715160884,2026-06-02,0,Acquisition or Disposition of Shares by Subsidiaries/Affiliates,10-1,C04057-2026,#viewer
+JFC,2026-06-02,130.6,134.9,0.032924961715160884,2026-06-03,1,Change in Shareholdings of Directors and Principal Officers,13-1,C04087-2026,#viewer
+JFC,2026-06-02,130.6,134.9,0.032924961715160884,2026-06-03,1,Change in Shareholdings of Directors and Principal Officers,13-1,C04090-2026,#viewer
+JFC,2026-06-02,130.6,134.9,0.032924961715160884,2026-06-03,1,Acquisition or Disposition of Shares by Subsidiaries/Affiliates,10-1,C04092-2026,#viewer
+BDO,2026-06-03,114.1,116.5,0.02103418054338305,2026-06-01,-2,Change in Number of Issued and/or Outstanding Shares,4-11,C04031-2026,#viewer
+BDO,2026-06-03,114.1,116.5,0.02103418054338305,2026-06-01,-2,Change in Shareholdings of Directors and Principal Officers,13-1,C04036-2026,#viewer
+BDO,2026-06-03,114.1,116.5,0.02103418054338305,2026-06-01,-2,Change in Shareholdings of Directors and Principal Officers,13-1,C04037-2026,#viewer
+BDO,2026-06-03,114.1,116.5,0.02103418054338305,2026-06-03,0,Change in Shareholdings of Directors and Principal Officers,13-1,C04107-2026,#viewer
+BDO,2026-06-03,114.1,116.5,0.02103418054338305,2026-06-04,1,Change in Shareholdings of Directors and Principal Officers,13-1,C04133-2026,#viewer
+ICT,2026-06-03,830.0,875.0,0.05421686746987952,2026-06-01,-2,Share Buy-Back Transactions,9-1,C04047-2026,#viewer
+ICT,2026-06-03,830.0,875.0,0.05421686746987952,2026-06-02,-1,Share Buy-Back Transactions,9-1,C04085-2026,#viewer
+ICT,2026-06-03,830.0,875.0,0.05421686746987952,2026-06-03,0,Material Information/Transactions,4-30,C04105-2026,#viewer
+ICT,2026-06-03,830.0,875.0,0.05421686746987952,2026-06-03,0,"Change in Directors and/or Officers (Resignation, Removal or Appointment, Election and/or Promotion)",4-8,C04106-2026,#viewer
+MYNLD,2026-06-03,22.6,23.4,0.03539823008849545,2026-06-02,-1,"Change in Directors and/or Officers (Resignation, Removal or Appointment, Election and/or Promotion)",4-8,C04059-2026,#viewer
+BDO,2026-06-04,116.5,118.9,0.02060085836909876,2026-06-01,-3,Change in Number of Issued and/or Outstanding Shares,4-11,C04031-2026,#viewer
+BDO,2026-06-04,116.5,118.9,0.02060085836909876,2026-06-01,-3,Change in Shareholdings of Directors and Principal Officers,13-1,C04036-2026,#viewer
+BDO,2026-06-04,116.5,118.9,0.02060085836909876,2026-06-01,-3,Change in Shareholdings of Directors and Principal Officers,13-1,C04037-2026,#viewer
+BDO,2026-06-04,116.5,118.9,0.02060085836909876,2026-06-03,-1,Change in Shareholdings of Directors and Principal Officers,13-1,C04107-2026,#viewer
+BDO,2026-06-04,116.5,118.9,0.02060085836909876,2026-06-04,0,Change in Shareholdings of Directors and Principal Officers,13-1,C04133-2026,#viewer
+ACEN,2026-06-05,3.1,3.45,0.11290322580645164,2026-06-05,0,Material Information/Transactions,ETF-12,C04148-2026,#viewer
+AP,2026-06-05,43.85,45.5,0.03762827822120863,2026-06-05,0,Clarification of News Reports,4-13,C04149-2026,#viewer
+JFC,2026-06-05,133.0,136.3,0.024812030075188056,2026-06-02,-3,Acquisition or Disposition of Shares by Subsidiaries/Affiliates,10-1,C04057-2026,#viewer
+JFC,2026-06-05,133.0,136.3,0.024812030075188056,2026-06-03,-2,Change in Shareholdings of Directors and Principal Officers,13-1,C04087-2026,#viewer
+JFC,2026-06-05,133.0,136.3,0.024812030075188056,2026-06-03,-2,Change in Shareholdings of Directors and Principal Officers,13-1,C04090-2026,#viewer
+JFC,2026-06-05,133.0,136.3,0.024812030075188056,2026-06-03,-2,Acquisition or Disposition of Shares by Subsidiaries/Affiliates,10-1,C04092-2026,#viewer
+JFC,2026-06-05,133.0,136.3,0.024812030075188056,2026-06-04,-1,Acquisition or Disposition of Shares by Subsidiaries/Affiliates,10-1,C04113-2026,#viewer
+JFC,2026-06-05,133.0,136.3,0.024812030075188056,2026-06-04,-1,Change in Shareholdings of Directors and Principal Officers,13-1,C04114-2026,#viewer
+JFC,2026-06-05,133.0,136.3,0.024812030075188056,2026-06-04,-1,[Amend-2]Notice of Annual or Special Stockholders' Meeting,7-1,C04129-2026,#viewer
+JFC,2026-06-05,133.0,136.3,0.024812030075188056,2026-06-05,0,Change in Shareholdings of Directors and Principal Officers,13-1,C04145-2026,#viewer
+JFC,2026-06-05,133.0,136.3,0.024812030075188056,2026-06-05,0,Acquisition or Disposition of Shares by Subsidiaries/Affiliates,10-1,C04146-2026,#viewer
