@@ -1,0 +1,41 @@
+source_type,template_name,matched_rows,unique_gain_days,unique_symbols,average_daily_gain,earliest_days_from_gain,latest_days_from_gain
+company_announcement,Material Information/Transactions,26,19,11,0.043852840119392805,-1,1
+company_announcement,Share Buy-Back Transactions,32,15,5,0.0396511659283784,-1,1
+company_announcement,Press Release,19,13,5,0.03433567212512207,-1,1
+other_report,Statement of Changes in Beneficial Ownership of Securities,45,12,8,0.03286766013432538,-1,1
+company_announcement,Change in Shareholdings of Directors and Principal Officers,19,11,3,0.03545822537986069,-1,1
+other_report,Information Statement,14,10,9,0.03780829393028238,-1,1
+financial_report,Quarterly Report,9,7,8,0.04555942702603922,0,1
+company_announcement,Declaration of Cash Dividends,7,6,5,0.04319330692711476,-1,1
+company_announcement,Notice of Analysts'/Investors' Briefing,5,5,3,0.030095859332247066,-1,1
+company_announcement,Acquisition or Disposition of Shares by Subsidiaries/Affiliates,8,4,1,0.02935469725969706,-1,1
+company_announcement,"Change in Directors and/or Officers (Resignation, Removal or Appointment, Election and/or Promotion)",5,4,3,0.0454724479948384,-1,1
+company_announcement,Results of Annual or Special Stockholders' Meeting,4,4,4,0.031234853156279538,-1,1
+financial_report,Annual Report,4,4,4,0.02795018712695352,-1,0
+other_report,Public Ownership Report,4,4,4,0.03715039598915277,-1,0
+company_announcement,Change in Number of Issued and/or Outstanding Shares,3,3,2,0.02590219969301778,-1,0
+company_announcement,Clarification of News Reports,3,3,2,0.04018048116243834,0,1
+company_announcement,Results of Organizational Meeting of Board of Directors,3,3,3,0.029881764992686456,-1,1
+financial_report,[Amend-1]Annual Report,3,3,2,0.025993442622950825,0,1
+other_report,List of Top 100 Stockholders (Common Shares),3,3,3,0.03979811722985785,-1,0
+other_report,[Amend-1]Report by Owner of More Than Five Percent,3,3,2,0.026088595274991147,-1,1
+company_announcement,[Amend-1]Amendments to By-Laws,3,2,2,0.03234126984126986,0,1
+other_report,"Other SEC Forms, Reports and Requirements",3,2,3,0.03495921034268391,-1,1
+other_report,[Amend-1]Integrated Annual Corporate Governance Report,3,2,2,0.04054659367103891,-1,0
+company_announcement,Amendments to By-Laws,2,2,1,0.02740169123423137,-1,0
+company_announcement,[Amend-1]Acquisition or Disposition of Shares of Another Corporation,2,2,2,0.024479166666666666,0,0
+company_announcement,[Amend-1]Amendments to Articles of Incorporation,2,2,2,0.029464285714285728,0,1
+company_announcement,[Amend-1]Share Buy-Back Transactions,2,2,1,0.03656563367514595,-1,0
+company_announcement,[Amend-2]Notice of Annual or Special Stockholders' Meeting,2,2,2,0.02484382598286766,-1,0
+other_report,Initial Statement of Beneficial Ownership of Securities,2,2,2,0.030249541614377394,1,1
+other_report,List of Top 100 Stockholders (Preferred Shares),6,1,1,0.058020477815699634,-1,-1
+other_report,Integrated Annual Corporate Governance Report,5,1,5,0.05694737820553595,-1,0
+company_announcement,[Amend-1]Creation and Issuance of New Equity Security,1,1,1,0.020833333333333332,1,1
+company_announcement,[Amend-1]Declaration of Cash Dividends,1,1,1,0.029900332225913723,0,0
+company_announcement,[Amend-1]Declassification of Shares,1,1,1,0.020833333333333332,1,1
+company_announcement,[Amend-1]Material Information/Transactions,1,1,1,0.020833333333333332,1,1
+other_report,Request for extension to file SEC Form 17-A,1,1,1,0.03448275862068969,1,1
+other_report,"[Amend-1]Other SEC Forms, Reports and Requirements",1,1,1,0.02103418054338305,-1,-1
+other_report,"[Amend-26]Other SEC Forms, Reports and Requirements",1,1,1,0.04184457728437238,0,0
+other_report,"[Amend-29]Other SEC Forms, Reports and Requirements",1,1,1,0.0474060822898032,0,0
+other_report,[Amend-4]Report by Owner of More Than Five Percent,1,1,1,0.021686746987951772,1,1

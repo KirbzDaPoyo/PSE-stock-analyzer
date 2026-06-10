@@ -248,7 +248,7 @@ def analyze(df):
 
     return pd.concat(results).sort_values(["date", "symbol"])
 
-def match_gain_days_with_disclosures(two_percent_days, disclosures, window_before=3, window_after=1):
+def match_gain_days_with_disclosures(two_percent_days, disclosures, window_before=1, window_after=1):
     if two_percent_days.empty or disclosures.empty:
         return pd.DataFrame()
 
@@ -293,6 +293,117 @@ def match_gain_days_with_disclosures(two_percent_days, disclosures, window_befor
             })
 
     return pd.DataFrame(rows)
+
+def summarize_disclosure_baseline(disclosures, gain_days_with_disclosures):
+    if disclosures.empty:
+        return pd.DataFrame()
+
+    all_summary = (
+        disclosures
+        .groupby(["source_type", "template_name"])
+        .agg(
+            total_disclosures=("template_name", "count"),
+            total_symbols=("symbol", "nunique")
+        )
+        .reset_index()
+    )
+
+    if gain_days_with_disclosures.empty:
+        all_summary["matched_disclosures"] = 0
+        all_summary["matched_gain_days"] = 0
+        all_summary["matched_symbols"] = 0
+        return all_summary
+
+    matched_summary = (
+        gain_days_with_disclosures
+        .groupby(["source_type", "template_name"])
+        .agg(
+            matched_disclosures=("template_name", "count"),
+            matched_gain_days=("gain_date", "nunique"),
+            matched_symbols=("symbol", "nunique"),
+            average_daily_gain=("daily_gain", "mean")
+        )
+        .reset_index()
+    )
+
+    summary = all_summary.merge(
+        matched_summary,
+        on=["source_type", "template_name"],
+        how="left"
+    )
+
+    summary["matched_disclosures"] = summary["matched_disclosures"].fillna(0)
+    summary["matched_gain_days"] = summary["matched_gain_days"].fillna(0)
+    summary["matched_symbols"] = summary["matched_symbols"].fillna(0)
+    summary["average_daily_gain"] = summary["average_daily_gain"].fillna(0)
+
+    summary = summary.sort_values(
+        ["matched_gain_days", "matched_symbols", "average_daily_gain"],
+        ascending=False
+    )
+
+    return summary
+
+def summarize_disclosure_patterns(gain_days_with_disclosures):
+    if gain_days_with_disclosures.empty:
+        return pd.DataFrame()
+
+    summary = (
+        gain_days_with_disclosures
+        .groupby(["source_type", "template_name"])
+        .agg(
+            matched_rows=("template_name", "count"),
+            unique_gain_days=("gain_date", "nunique"),
+            unique_symbols=("symbol", "nunique"),
+            average_daily_gain=("daily_gain", "mean"),
+            earliest_days_from_gain=("days_from_gain", "min"),
+            latest_days_from_gain=("days_from_gain", "max")
+        )
+        .reset_index()
+        .sort_values(["unique_gain_days", "matched_rows"], ascending=False)
+    )
+
+    return summary
+
+def create_final_pattern_summary(disclosure_baseline_summary):
+    if disclosure_baseline_summary.empty:
+        return pd.DataFrame()
+
+    summary = disclosure_baseline_summary.copy()
+
+    summary = summary.sort_values(
+        ["matched_gain_days", "matched_symbols", "average_daily_gain"],
+        ascending=False
+    )
+
+    summary["pattern"] = (
+        summary["source_type"].astype(str)
+        + " - "
+        + summary["template_name"].astype(str)
+    )
+
+    summary["pattern_explanation"] = (
+        "This disclosure pattern appeared near "
+        + summary["matched_gain_days"].astype(int).astype(str)
+        + " gain day(s), across "
+        + summary["matched_symbols"].astype(int).astype(str)
+        + " stock(s), with an average daily gain of "
+        + (summary["average_daily_gain"] * 100).round(2).astype(str)
+        + "%."
+    )
+
+    summary = summary[[
+        "pattern",
+        "pattern_explanation",
+        "source_type",
+        "template_name",
+        "total_disclosures",
+        "matched_gain_days",
+        "matched_symbols",
+        "average_daily_gain"
+    ]]
+
+    return summary
 
 def main():
     output_dir = Path("output")
@@ -352,11 +463,27 @@ def main():
         two_percent_days,
         disclosures
     )
+
+    disclosure_baseline_summary = summarize_disclosure_baseline(
+        disclosures,
+        gain_days_with_disclosures
+    )
+
+    disclosure_pattern_summary = summarize_disclosure_patterns(
+        gain_days_with_disclosures
+    )
+
+    final_pattern_summary = create_final_pattern_summary(
+        disclosure_baseline_summary
+    )
     
     prices.to_csv(output_dir / "prices.csv", index=False)
     two_percent_days.to_csv(output_dir / "two_percent_days.csv", index=False)
     disclosures.to_csv(output_dir / "disclosures.csv", index=False)
     gain_days_with_disclosures.to_csv(output_dir / "gain_days_with_disclosures.csv", index=False)
+    disclosure_baseline_summary.to_csv(output_dir / "disclosure_baseline_summary.csv", index=False)
+    disclosure_pattern_summary.to_csv(output_dir / "disclosure_pattern_summary.csv", index=False)
+    final_pattern_summary.to_csv(output_dir / "final_pattern_summary.csv", index=False)
 
     print("")
     print("Finished.")
@@ -368,10 +495,22 @@ def main():
     print("| output/disclosures.csv")
     print("| output/gain_days_with_disclosures.csv")
     print("| output/diagnostics.csv")
+    print("| output/disclosure_baseline_summary.csv")
+    print("| output/disclosure_pattern_summary.csv")
+    print("| output/final_pattern_summary.csv")
 
     if not two_percent_days.empty:
         print("")
         print(two_percent_days.to_string(index=False))
+    
+    if not final_pattern_summary.empty:
+        print("")
+        print("Top detected disclosure patterns:")
+
+        for number, (_, row) in enumerate(final_pattern_summary.head(10).iterrows(), start=1):
+            print("")
+            print(f"{number}. {row['pattern']}")
+            print(f"   {row['pattern_explanation']}")
 
 if __name__ == "__main__":
     main()

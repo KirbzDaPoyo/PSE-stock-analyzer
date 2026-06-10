@@ -1,0 +1,88 @@
+source_type,template_name,total_disclosures,total_symbols,matched_disclosures,matched_gain_days,matched_symbols,average_daily_gain
+company_announcement,Material Information/Transactions,60,15,26.0,19.0,11.0,0.043852840119392805
+company_announcement,Share Buy-Back Transactions,86,5,32.0,15.0,5.0,0.0396511659283784
+company_announcement,Press Release,39,15,19.0,13.0,5.0,0.03433567212512207
+other_report,Statement of Changes in Beneficial Ownership of Securities,80,11,45.0,12.0,8.0,0.03286766013432538
+company_announcement,Change in Shareholdings of Directors and Principal Officers,48,5,19.0,11.0,3.0,0.03545822537986069
+other_report,Information Statement,24,16,14.0,10.0,9.0,0.03780829393028238
+financial_report,Quarterly Report,18,18,9.0,7.0,8.0,0.04555942702603922
+company_announcement,Declaration of Cash Dividends,18,11,7.0,6.0,5.0,0.04319330692711476
+company_announcement,Notice of Analysts'/Investors' Briefing,18,15,5.0,5.0,3.0,0.030095859332247066
+other_report,Public Ownership Report,17,17,4.0,4.0,4.0,0.03715039598915277
+company_announcement,Results of Annual or Special Stockholders' Meeting,14,14,4.0,4.0,4.0,0.031234853156279538
+financial_report,Annual Report,15,15,4.0,4.0,4.0,0.02795018712695352
+company_announcement,"Change in Directors and/or Officers (Resignation, Removal or Appointment, Election and/or Promotion)",8,6,5.0,4.0,3.0,0.0454724479948384
+company_announcement,Acquisition or Disposition of Shares by Subsidiaries/Affiliates,11,1,8.0,4.0,1.0,0.02935469725969706
+other_report,List of Top 100 Stockholders (Common Shares),17,17,3.0,3.0,3.0,0.03979811722985785
+company_announcement,Results of Organizational Meeting of Board of Directors,14,14,3.0,3.0,3.0,0.029881764992686456
+company_announcement,Clarification of News Reports,12,8,3.0,3.0,2.0,0.04018048116243834
+other_report,[Amend-1]Report by Owner of More Than Five Percent,2,2,3.0,3.0,2.0,0.026088595274991147
+financial_report,[Amend-1]Annual Report,2,2,3.0,3.0,2.0,0.025993442622950825
+company_announcement,Change in Number of Issued and/or Outstanding Shares,13,5,3.0,3.0,2.0,0.02590219969301778
+other_report,"Other SEC Forms, Reports and Requirements",14,10,3.0,2.0,3.0,0.03495921034268391
+other_report,[Amend-1]Integrated Annual Corporate Governance Report,3,3,3.0,2.0,2.0,0.04054659367103891
+company_announcement,[Amend-1]Amendments to By-Laws,6,5,3.0,2.0,2.0,0.03234126984126986
+other_report,Initial Statement of Beneficial Ownership of Securities,16,10,2.0,2.0,2.0,0.030249541614377394
+company_announcement,[Amend-1]Amendments to Articles of Incorporation,7,5,2.0,2.0,2.0,0.029464285714285728
+company_announcement,[Amend-2]Notice of Annual or Special Stockholders' Meeting,4,4,2.0,2.0,2.0,0.02484382598286766
+company_announcement,[Amend-1]Acquisition or Disposition of Shares of Another Corporation,3,3,2.0,2.0,2.0,0.024479166666666666
+company_announcement,[Amend-1]Share Buy-Back Transactions,1,1,2.0,2.0,1.0,0.03656563367514595
+company_announcement,Amendments to By-Laws,4,3,2.0,2.0,1.0,0.02740169123423137
+other_report,Integrated Annual Corporate Governance Report,18,17,5.0,1.0,5.0,0.05694737820553595
+other_report,List of Top 100 Stockholders (Preferred Shares),12,4,6.0,1.0,1.0,0.058020477815699634
+other_report,"[Amend-29]Other SEC Forms, Reports and Requirements",1,1,1.0,1.0,1.0,0.0474060822898032
+other_report,"[Amend-26]Other SEC Forms, Reports and Requirements",1,1,1.0,1.0,1.0,0.04184457728437238
+other_report,Request for extension to file SEC Form 17-A,2,2,1.0,1.0,1.0,0.03448275862068969
+company_announcement,[Amend-1]Declaration of Cash Dividends,1,1,1.0,1.0,1.0,0.029900332225913723
+other_report,[Amend-4]Report by Owner of More Than Five Percent,1,1,1.0,1.0,1.0,0.021686746987951772
+other_report,"[Amend-1]Other SEC Forms, Reports and Requirements",2,2,1.0,1.0,1.0,0.02103418054338305
+company_announcement,[Amend-1]Creation and Issuance of New Equity Security,2,2,1.0,1.0,1.0,0.020833333333333332
+company_announcement,[Amend-1]Declassification of Shares,1,1,1.0,1.0,1.0,0.020833333333333332
+company_announcement,[Amend-1]Material Information/Transactions,2,2,1.0,1.0,1.0,0.020833333333333332
+company_announcement,Acquisition or Disposition of Shares of Another Corporation,3,3,0.0,0.0,0.0,0.0
+company_announcement,Amendments to Articles of Incorporation,2,2,0.0,0.0,0.0,0.0
+company_announcement,Change in Corporate Contact Details and/or Website,1,1,0.0,0.0,0.0,0.0
+company_announcement,Change in Par Value,1,1,0.0,0.0,0.0,0.0
+company_announcement,Creation and Issuance of New Equity Security,2,2,0.0,0.0,0.0,0.0
+company_announcement,Declassification of Shares,1,1,0.0,0.0,0.0,0.0
+company_announcement,Disbursement of Proceeds and Progress Report,3,3,0.0,0.0,0.0,0.0
+company_announcement,Notice of Annual or Special Stockholders' Meeting,4,4,0.0,0.0,0.0,0.0
+company_announcement,Postponement of Annual Stockholders' Meeting,1,1,0.0,0.0,0.0,0.0
+company_announcement,Reclassification of Shares,1,1,0.0,0.0,0.0,0.0
+company_announcement,Redemption of Security,1,1,0.0,0.0,0.0,0.0
+company_announcement,Reinvestment Plan Progress Report,3,1,0.0,0.0,0.0,0.0
+company_announcement,Update on Corporate Actions/Material Transactions/Agreements,1,1,0.0,0.0,0.0,0.0
+company_announcement,Voluntary Trading Suspension,1,1,0.0,0.0,0.0,0.0
+company_announcement,[Amend-1]Change in Corporate Name and/or Stock Symbol,1,1,0.0,0.0,0.0,0.0
+company_announcement,"[Amend-1]Change in Directors and/or Officers (Resignation, Removal or Appointment, Election and/or Promotion)",1,1,0.0,0.0,0.0,0.0
+company_announcement,[Amend-1]Change in Par Value,1,1,0.0,0.0,0.0,0.0
+company_announcement,[Amend-1]Change in Shareholdings of Directors and Principal Officers,1,1,0.0,0.0,0.0,0.0
+company_announcement,[Amend-1]Clarification of News Reports,1,1,0.0,0.0,0.0,0.0
+company_announcement,[Amend-1]Notice of Analysts'/Investors' Briefing,1,1,0.0,0.0,0.0,0.0
+company_announcement,[Amend-1]Notice of Annual or Special Stockholders' Meeting,7,7,0.0,0.0,0.0,0.0
+company_announcement,[Amend-1]Reclassification of Shares,2,2,0.0,0.0,0.0,0.0
+company_announcement,[Amend-1]Results of Organizational Meeting of Board of Directors,1,1,0.0,0.0,0.0,0.0
+company_announcement,[Amend-2]Amendments to Articles of Incorporation,3,2,0.0,0.0,0.0,0.0
+company_announcement,[Amend-2]Amendments to By-Laws,2,2,0.0,0.0,0.0,0.0
+company_announcement,[Amend-2]Change in Corporate Name and/or Stock Symbol,1,1,0.0,0.0,0.0,0.0
+company_announcement,[Amend-2]Creation and Issuance of New Equity Security,1,1,0.0,0.0,0.0,0.0
+company_announcement,[Amend-2]Declassification of Shares,1,1,0.0,0.0,0.0,0.0
+company_announcement,[Amend-3]Amendments to Articles of Incorporation,1,1,0.0,0.0,0.0,0.0
+company_announcement,[Amend-3]Amendments to By-Laws,1,1,0.0,0.0,0.0,0.0
+financial_report,[Amend-1]Quarterly Report,1,1,0.0,0.0,0.0,0.0
+other_report,Annual Verification of the Department of Energy,1,1,0.0,0.0,0.0,0.0
+other_report,Request for extension to file SEC Form 17-Q,1,1,0.0,0.0,0.0,0.0
+other_report,[Amend-1]Information Statement,1,1,0.0,0.0,0.0,0.0
+other_report,[Amend-1]Initial Statement of Beneficial Ownership of Securities,2,2,0.0,0.0,0.0,0.0
+other_report,[Amend-1]Statement of Changes in Beneficial Ownership of Securities,4,2,0.0,0.0,0.0,0.0
+other_report,"[Amend-25]Other SEC Forms, Reports and Requirements",1,1,0.0,0.0,0.0,0.0
+other_report,"[Amend-27]Other SEC Forms, Reports and Requirements",1,1,0.0,0.0,0.0,0.0
+other_report,"[Amend-28]Other SEC Forms, Reports and Requirements",1,1,0.0,0.0,0.0,0.0
+other_report,[Amend-2]Initial Statement of Beneficial Ownership of Securities,1,1,0.0,0.0,0.0,0.0
+other_report,[Amend-2]Report by Owner of More Than Five Percent,1,1,0.0,0.0,0.0,0.0
+other_report,[Amend-2]Statement of Changes in Beneficial Ownership of Securities,1,1,0.0,0.0,0.0,0.0
+other_report,"[Amend-3]Other SEC Forms, Reports and Requirements",1,1,0.0,0.0,0.0,0.0
+other_report,[Amend-3]Report by Owner of More Than Five Percent,1,1,0.0,0.0,0.0,0.0
+other_report,"[Amend-5]Other SEC Forms, Reports and Requirements",1,1,0.0,0.0,0.0,0.0
+other_report,[Amend-5]Report by Owner of More Than Five Percent,1,1,0.0,0.0,0.0,0.0
+other_report,"[Amend-9]Other SEC Forms, Reports and Requirements",1,1,0.0,0.0,0.0,0.0
